@@ -1,0 +1,7 @@
+{
+  "name": "ChainGuard - Product Authenticity System",
+  "description": "A blockchain-simulated supply chain tracking application. It features role-based access control (Manufacturer, Quality, Distributor, Retailer, Customer), QR code generation, and a public verification portal to ensure product authenticity.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
